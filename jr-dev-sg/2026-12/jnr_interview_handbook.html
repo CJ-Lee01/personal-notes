@@ -1,0 +1,1756 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>JrDevSG — Technical Interview Practice Handbook</title><style>body{font:16px/1.65 system-ui,sans-serif;color:#203047;background:#f4f7fb;margin:0}main{max-width:1100px;margin:auto;padding:40px 30px;background:white}h1{font-size:2.2rem;line-height:1.2}h2{margin-top:2.5em;border-bottom:2px solid #dbe4ef;padding-bottom:.35em}h3{margin-top:1.5em}a{color:#175b9b;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:.91rem;margin:1.3em 0;display:block;overflow-x:auto}th,td{padding:10px 12px;border:1px solid #dce4ed;vertical-align:top}th{background:#e9eff7;text-align:left}tr:nth-child(even){background:#f8fafc}figure{margin:1.5em 0} .viz,.levels,.flow{border:1px solid #dce4ed;border-radius:12px;padding:20px;background:#fafcff}.legend{display:flex;gap:24px;color:#356ba5}.legend span+span{color:#168477}.barlabel{font-weight:600;margin-top:12px}.barrow{display:flex;align-items:center;gap:12px;margin:5px 0}.barrow b{width:28px}.track{height:14px;background:#e6edf5;border-radius:4px;flex:1;overflow:hidden}.bar{height:100%;border-radius:4px}.j{background:#477cb5}.s{background:#168477}.flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.flow div{flex:1;min-width:100px;padding:12px;background:#e9eff7;border-radius:7px;text-align:center}.arrow{color:#477cb5;font-size:1.4em}.levels div{padding:14px;border:1px solid #8ca9c9;border-radius:8px;background:#eaf1f9;text-align:center}.levels div div{margin:12px 20px 0;background:#dbe8f6}.levels div div div{background:#c9ddf1}.note,figcaption{font-size:.85rem;color:#53657a}nav{padding:16px;background:#edf3fa;border-radius:8px} @media print{body{background:white}main{padding:0}figure,table{break-inside:avoid}a{color:inherit}}
+*{box-sizing:border-box}body{margin:0;background:#f2f5f7;color:#203040;font:16px/1.65 system-ui,sans-serif}main{max-width:1000px;margin:32px auto;padding:48px;background:white;border-radius:12px}h1{font-size:2.2rem;line-height:1.2;color:#16344c}h2{font-size:1.35rem;margin-top:2.2em;border-bottom:1px solid #dce5eb;padding-bottom:.35em}a{color:#225d83}nav{background:#f1f5f8;padding:20px 28px;border-radius:8px}nav ol{columns:2;padding-left:20px}table{border-collapse:collapse;width:100%;margin:20px 0;font-size:.94rem}th,td{padding:10px 12px;border:1px solid #dce5eb;text-align:left;vertical-align:top}th{background:#e7eef4}figure{margin:24px 0;padding:18px;border:1px solid #dce5eb;border-radius:8px;break-inside:avoid}figcaption{font-weight:650;margin-bottom:12px}.diagram{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.node{flex:1;min-width:100px;background:#edf3f8;border:1px solid #b9cedd;padding:12px;border-radius:6px;text-align:center;font-size:.9rem}.arrow{color:#426b88}.nodes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.band{background:#e1f1ed;border:1px solid #91bcb0;padding:12px;text-align:center;margin-top:10px;border-radius:6px}.secondary{background:#f1f4f6;border-color:#dce5eb}@media(max-width:650px){main{margin:0;padding:20px}nav ol{columns:1}.nodes{grid-template-columns:repeat(2,1fr)}.diagram{flex-direction:column;align-items:stretch}.arrow{text-align:center;transform:rotate(90deg)}table{font-size:.82rem}th,td{padding:7px}}@media print{body{background:white}main{margin:0;padding:0;max-width:none}h2{break-after:avoid}tr{break-inside:avoid}nav{display:none}}
+main{max-width:1100px;margin:24px auto;padding:40px}h1:not(:first-child){margin-top:2em;border-top:3px solid #477cb5;padding-top:24px}nav ol{columns:1}table{display:block;overflow-x:auto}a{overflow-wrap:anywhere}figure{overflow:auto} @media(max-width:650px){main{padding:18px;margin:0}} @media print{main{padding:0;margin:0}h1:not(:first-child){break-before:page}table{display:table}nav{display:none}}</style></head><body><main><h1 id="jrdevsg-technical-interview-practice-handbook">JrDevSG —
+Technical Interview Practice Handbook</h1><nav><strong>Handbook contents</strong><ol><li><a href="#part-i-interview-research">Part I — Interview research</a></li><li><a href="#part-ii-changing-junior-expectations">Part II — Changing junior
+expectations</a></li><li><a href="#part-iii-session-facilitation">Part III — Session
+facilitation</a></li><li><a href="#part-iv-evaluation-principles">Part IV — Evaluation
+principles</a></li><li><a href="#part-v-practical-rubric">Part V — Practical rubric</a></li><li><a href="#appendix-research-sources-and-frequency-audit">Appendix —
+Research sources and frequency audit</a></li></ol></nav>
+<p><em>December 2026 · Working facilitator guide</em></p>
+<p>Purpose: help participants develop and demonstrate technical
+reasoning, not rank them or reproduce a particular employer’s hiring
+process. Communication should not become a bottleneck to expressing
+their thinking.</p>
+<h2 id="contents">Contents</h2>
+<ul>
+<li>Part I — Interview research</li>
+<li>Part II — Changing junior expectations</li>
+<li>Part III — Session facilitation</li>
+<li>Part IV — Evaluation principles</li>
+<li>Part V — Practical rubric</li>
+<li>Appendix — Research sources and frequency audit</li>
+</ul>
+<h1 id="part-i-interview-research">Part I — Interview research</h1>
+<p>Research snapshot: 11 December 2026. Based on
+<code>jrdevsg_interview_research.csv</code> (26 employer groups, 52
+level-specific rows) and the preceding research discussion. This is a
+working report, not a validated hiring rubric.</p>
+<h2 id="common-interview-patterns">1. Common interview patterns</h2>
+<p>Algorithmic coding remains relevant at both levels. Senior interviews
+tend to add design, technical depth and project discussions rather than
+replace coding. Practical implementation and debugging also occur at
+junior level.</p>
+<table>
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Format</th>
+<th>Junior</th>
+<th>Senior</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Coding assessments and live coding</td>
+<td>Common in available reports</td>
+<td>Also common</td>
+</tr>
+<tr class="even">
+<td>CS fundamentals</td>
+<td>Foundational and role-specific</td>
+<td>Applied and role-specific</td>
+</tr>
+<tr class="odd">
+<td>Progressive coding / collaboration</td>
+<td>Observed</td>
+<td>Observed</td>
+</tr>
+<tr class="even">
+<td>Practical implementation and debugging</td>
+<td>Observed in selected firms</td>
+<td>Observed in selected firms</td>
+</tr>
+<tr class="odd">
+<td>Design</td>
+<td>Not explicitly reported in junior CSV summaries</td>
+<td>Frequently mentioned</td>
+</tr>
+<tr class="even">
+<td>Project discussion</td>
+<td>Observed</td>
+<td>Observed</td>
+</tr>
+<tr class="odd">
+<td>AI-assisted coding</td>
+<td>Emerging</td>
+<td>Emerging</td>
+</tr>
+</tbody>
+</table>
+<h2 id="frequency-of-observed-interview-patterns">2. Frequency of
+observed interview patterns</h2><figure class="viz">
+<div class="legend">
+<span>● Junior</span><span>● Senior</span>
+</div>
+<div class="barlabel">
+Coding / programming
+</div>
+<div class="barrow">
+<div class="track">
+<div class="bar j" style="width:65.38%">
+</div>
+</div>
+<b>17</b>
+</div>
+<div class="barrow">
+<div class="track">
+<div class="bar s" style="width:53.85%">
+</div>
+</div>
+<b>14</b>
+</div>
+<div class="barlabel">
+Design
+</div>
+<div class="barrow">
+<div class="track">
+<div class="bar j" style="width:0.00%">
+</div>
+</div>
+<b>0</b>
+</div>
+<div class="barrow">
+<div class="track">
+<div class="bar s" style="width:38.46%">
+</div>
+</div>
+<b>10</b>
+</div>
+<div class="barlabel">
+Debugging
+</div>
+<div class="barrow">
+<div class="track">
+<div class="bar j" style="width:3.85%">
+</div>
+</div>
+<b>1</b>
+</div>
+<div class="barrow">
+<div class="track">
+<div class="bar s" style="width:7.69%">
+</div>
+</div>
+<b>2</b>
+</div>
+<div class="barlabel">
+Progressive / multipart coding
+</div>
+<div class="barrow">
+<div class="track">
+<div class="bar j" style="width:3.85%">
+</div>
+</div>
+<b>1</b>
+</div>
+<div class="barrow">
+<div class="track">
+<div class="bar s" style="width:3.85%">
+</div>
+</div>
+<b>1</b>
+</div>
+<div class="barlabel">
+AI-assisted coding
+</div>
+<div class="barrow">
+<div class="track">
+<div class="bar j" style="width:3.85%">
+</div>
+</div>
+<b>1</b>
+</div>
+<div class="barrow">
+<div class="track">
+<div class="bar s" style="width:3.85%">
+</div>
+</div>
+<b>1</b>
+</div>
+</figure>
+<p>Counts below are a fresh manual coding of the candidate-summary
+column, not population estimates. Each employer counts once per level
+per tag. Missing or vague summaries are not counted. Some rows are
+seniority proxies; source links do not guarantee independent
+corroboration.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Pattern</th>
+<th style="text-align: right;">Junior (of 26)</th>
+<th style="text-align: right;">Senior (of 26)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Coding / programming</td>
+<td style="text-align: right;">17</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr class="even">
+<td>Design (any explicit design mention)</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="odd">
+<td>Debugging</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="even">
+<td>Progressive / multipart coding</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="odd">
+<td>AI-assisted coding</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+<p>Secondary links: 18/26 junior and 17/26 senior rows (35/52 overall).
+Design includes unspecified design, not necessarily a dedicated system
+design round. Coding includes implementation and AI coding, not just
+algorithms. Counts supersede earlier informal counts where definitions
+differ.</p>
+<h3 id="employer-categories-and-coverage">Employer categories and
+coverage</h3>
+<table style="width:100%;">
+<colgroup>
+<col style="width: 16%"/>
+<col style="width: 22%"/>
+<col style="width: 22%"/>
+<col style="width: 22%"/>
+<col style="width: 16%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Category</th>
+<th style="text-align: right;">Employers</th>
+<th style="text-align: right;">Junior links</th>
+<th style="text-align: right;">Senior links</th>
+<th>Observed process and expectations (interpretation)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Big Tech</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td>Coding at both levels; senior design appears consistently.
+Correctness, efficiency and design reasoning are plausible shared
+expectations.</td>
+</tr>
+<tr class="even">
+<td>Regional technology</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td>Coding assessments, project discussions and technical fundamentals;
+experienced reports include networking and production debugging.
+Seniority often unclear.</td>
+</tr>
+<tr class="odd">
+<td>Public sector</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">1</td>
+<td>Coding assessments and project/fundamentals discussions; GovTech
+senior design reported. OGP publishes a shared process across
+levels.</td>
+</tr>
+<tr class="even">
+<td>Finance</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">6</td>
+<td>Coding, SQL/OOP and technical fundamentals; senior design and
+practical review in some firms. Stripe is a practical-coding
+outlier.</td>
+</tr>
+<tr class="odd">
+<td>Quant trading</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">2</td>
+<td>Collaborative or progressive coding, systems fundamentals and
+implementation; design appears in some experienced reports.</td>
+</tr>
+<tr class="even">
+<td>Enterprise</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td>Thoughtworks senior repository-based implementation and design;
+insufficient secondary evidence for broader conclusions.</td>
+</tr>
+</tbody>
+</table>
+<p>Regional technology is a market grouping, not a headquarters
+classification: ByteDance/TikTok is international. Finance combines
+local banks and global firms; DBS and OCBC should not be assumed to
+follow US bank practices. Big Tech evidence is mostly global, whereas
+several regional and public-sector reports are Singapore-specific.
+Differences may reflect evidence coverage rather than actual hiring
+differences.</p>
+<h2 id="five-recurring-technical-interview-patterns">3. Five recurring
+technical interview patterns</h2><figure class="flow">
+<div>
+Initial problem
+</div>
+<span class="arrow">→</span>
+<div>
+New constraint
+</div>
+<span class="arrow">→</span>
+<div>
+Extend solution
+</div>
+<span class="arrow">→</span>
+<div>
+Check regressions
+</div>
+</figure><figure class="flow">
+<div>
+Clarify requirements
+</div>
+<span class="arrow">→</span>
+<div>
+Develop approach
+</div>
+<span class="arrow">→</span>
+<div>
+Implement
+</div>
+<span class="arrow">→</span>
+<div>
+Verify
+</div>
+<span class="arrow">→</span>
+<div>
+Discuss trade-offs
+</div>
+</figure>
+<table>
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Pattern</th>
+<th>Examples</th>
+<th>Junior focus (inferred)</th>
+<th>Senior focus (inferred)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Algorithmic problem-solving</td>
+<td>Meta, Amazon, Shopee, OGP</td>
+<td>Correct algorithm, complexity, implementation</td>
+<td>Alternatives, trade-offs, robust implementation</td>
+</tr>
+<tr class="even">
+<td>Progressive problem-solving</td>
+<td>Jane Street; Stripe practical tasks</td>
+<td>Adapt to new requirements</td>
+<td>Manage interactions and extensibility</td>
+</tr>
+<tr class="odd">
+<td>Practical software engineering</td>
+<td>Stripe, Thoughtworks, JPMorgan</td>
+<td>Understand code, implement and debug</td>
+<td>Evaluate architecture, regression risk and maintainability</td>
+</tr>
+<tr class="even">
+<td>Technical fundamentals</td>
+<td>HRT, Visa, DBS, Shopee</td>
+<td>Explain foundational concepts</td>
+<td>Apply concepts to engineering scenarios</td>
+</tr>
+<tr class="odd">
+<td>Design and engineering judgement</td>
+<td>Google, Meta, GovTech, Visa</td>
+<td>Basic decomposition and interfaces (hypothesis)</td>
+<td>Architecture, scalability, reliability and trade-offs</td>
+</tr>
+</tbody>
+</table>
+<h2 id="consolidating-common-expectations">4. Consolidating common
+expectations</h2>
+<table>
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Competency</th>
+<th>Junior</th>
+<th>Senior</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Comprehension</td>
+<td>Clarify defined requirements</td>
+<td>Resolve ambiguity and competing constraints</td>
+</tr>
+<tr class="even">
+<td>Decomposition</td>
+<td>Break problems into steps</td>
+<td>Decompose interacting components</td>
+</tr>
+<tr class="odd">
+<td>Algorithms</td>
+<td>Correct and efficient solution</td>
+<td>Evaluate alternatives and trade-offs</td>
+</tr>
+<tr class="even">
+<td>Implementation</td>
+<td>Working readable code</td>
+<td>Robust, maintainable code</td>
+</tr>
+<tr class="odd">
+<td>Verification</td>
+<td>Test edge cases and correctness</td>
+<td>Consider regressions and failure modes</td>
+</tr>
+<tr class="even">
+<td>Adaptability</td>
+<td>Respond to feedback and changes</td>
+<td>Adapt designs and implementations independently</td>
+</tr>
+<tr class="odd">
+<td>Fundamentals</td>
+<td>Explain concepts</td>
+<td>Apply concepts to decisions</td>
+</tr>
+<tr class="even">
+<td>Communication</td>
+<td>Explain reasoning</td>
+<td>Justify decisions and alternatives</td>
+</tr>
+<tr class="odd">
+<td>Judgement</td>
+<td>Appropriate local decisions</td>
+<td>Broader engineering trade-offs</td>
+</tr>
+</tbody>
+</table>
+<p>These are inferred learning objectives, not verified internal scoring
+criteria. Official guidance from Amazon and Microsoft supports coding,
+design and testing broadly, but does not establish all level-specific
+distinctions.</p>
+<h2 id="how-seniority-changes-the-scope-of-assessment">5. How seniority
+changes the scope of assessment</h2><figure class="levels">
+<div>
+<b>Senior</b>
+<p>
+Architecture · Reliability · System-level trade-offs
+</p>
+<div>
+<b>Experienced</b>
+<p>
+Extensibility · Debugging · Practical constraints
+</p>
+<div>
+<b>Junior</b>
+<p>
+Algorithms · Coding · Testing · Communication
+</p>
+</div>
+</div>
+</div>
+<figcaption>
+Conceptual cumulative scope, not a universal levelling framework.
+</figcaption>
+</figure>
+<p>Junior: solve and explain a bounded problem. Experienced: solve it
+while accommodating changing requirements, maintainability and practical
+constraints. Senior: determine which solution is appropriate under
+competing system-level requirements. This is a conceptual progression,
+not a universal levelling framework. Junior engineers may also face
+practical or design tasks.</p>
+<h2 id="implications-for-jrdevsg">6. Implications for JrDevSG</h2>
+<p>Prioritise algorithmic and progressive problem-solving, collaborative
+coding, verification and debugging. Incorporate fundamentals through
+follow-up questions. Reserve repository-based exercises, full system
+design and project deep dives for dedicated sessions. Use changing
+constraints rather than merely harder problems to expose broader
+competencies. Do not derive scoring weights until evaluation criteria
+are separately researched.</p>
+<h1 id="part-ii-changing-junior-expectations">Part II — Changing junior
+expectations</h1>
+<h2 id="concern-are-senior-expectations-moving-down-to-junior-interviews">Concern:
+Are senior expectations moving down to junior interviews?</h2>
+<h3 id="distinguish-three-hypotheses">Distinguish three hypotheses</h3>
+<ul>
+<li>Difficulty: harder algorithmic problems at junior level. Not
+established by the dataset.</li>
+<li>Breadth: junior interviews include design, code review, debugging
+and judgement. Observed in selected firms.</li>
+<li>Proficiency: juniors must perform at the same standard as seniors.
+Not established.</li>
+</ul>
+<h3 id="evidence-and-counterevidence">Evidence and counterevidence</h3><figure class="flow">
+<div>
+<b>Traditional emphasis</b>
+<p>
+Algorithms, implementation, basic testing
+</p>
+</div>
+<span class="arrow">→</span>
+<div>
+<b>Emerging breadth</b>
+<p>
+Plus code review, verification and basic design judgement
+</p>
+</div>
+</figure><figure class="viz">
+<h3>
+Reported entry-level technology postings mentioning code review
+</h3>
+<div class="barlabel">
+2020 — 7.8%
+</div>
+<div class="track">
+<div class="bar s" style="width:31.2%">
+</div>
+</div>
+<div class="barlabel">
+2025 — 15.6%
+</div>
+<div class="track">
+<div class="bar s" style="width:62.4%">
+</div>
+</div>
+<div class="barlabel">
+Mid-2026 — 18.5%
+</div>
+<div class="track">
+<div class="bar s" style="width:74.0%">
+</div>
+</div>
+<figcaption>
+Provisional Burning Glass figures; job postings, not interview scoring.
+Scale: 0–25%.
+</figcaption>
+</figure><figure class="viz">
+<h3>
+Reported design-topic prevalence
+</h3>
+<div class="barlabel">
+Intern — 40/216 (18.5%)
+</div>
+<div class="track">
+<div class="bar j" style="width:18.51851851851852%">
+</div>
+</div>
+<div class="barlabel">
+Entry-level — 74/356 (20.8%)
+</div>
+<div class="track">
+<div class="bar j" style="width:20.786516853932586%">
+</div>
+</div>
+<div class="barlabel">
+Mid-level+ — 176/401 (43.9%)
+</div>
+<div class="track">
+<div class="bar j" style="width:43.89027431421446%">
+</div>
+</div>
+<figcaption>
+Provisional Inbyte figures from prior discussion; not longitudinal
+evidence.
+</figcaption>
+</figure>
+<table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Finding from earlier research discussion</th>
+<th>Interpretation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Jane Street reportedly announced campus experiments in software
+design, verification and LLM-assisted programming in November 2026.</td>
+<td>Potential direct evidence of changing interview breadth at one
+employer.</td>
+</tr>
+<tr class="even">
+<td>Stripe 2026 new-grad reports describe practical implementation,
+APIs, debugging and AI coding.</td>
+<td>Evidence of breadth, not a historical shift by itself.</td>
+</tr>
+<tr class="odd">
+<td>Inbyte 2026 analysis reportedly found design topics in 40/216
+intern, 74/356 entry-level and 176/401 mid-level-plus reports.</td>
+<td>Cross-sectional evidence only; topic does not imply a dedicated
+round.</td>
+</tr>
+<tr class="even">
+<td>IZA June 2026 study reportedly found a 14–15% relative decline in
+junior versus senior vacancies and increasing experience
+requirements.</td>
+<td>Job postings, not interview scoring.</td>
+</tr>
+<tr class="odd">
+<td>Burning Glass Institute November 2026 report reportedly found code
+review in 7.8% of entry-level technology postings in 2020, 15.6% in 2025
+and 18.5% in mid-2026.</td>
+<td>Potential longitudinal evidence for job requirements across
+technology occupations, not SWE interviews alone.</td>
+</tr>
+<tr class="even">
+<td>HackerRank 2025 report described 2024 hiring activity growth of 22%
+lead, 19% senior, 9% junior and 7% entry-level.</td>
+<td>Hiring activity is not interview difficulty.</td>
+</tr>
+<tr class="odd">
+<td>June 2026 SSRN study reportedly found senior-associated
+responsibilities widespread before GenAI, without a measurable overall
+increase.</td>
+<td>Counterevidence to a universal new downward shift.</td>
+</tr>
+</tbody>
+</table>
+<p>External study figures above are retained from the preceding
+discussion, not independently reverified in this report. Exact source
+links for Inbyte, IZA, Burning Glass and the Jane Street announcement
+were not preserved in the CSV; treat these claims as provisional until
+recovered. See <a href="https://www.hackerrank.com/research/developer-skills/2025">HackerRank
+report</a> and <a href="https://ssrn.com/abstract=6964539">SSRN
+study</a> (links not rechecked).</p>
+<h3 id="conclusion-and-practice-implications">Conclusion and practice
+implications</h3>
+<p>The strongest defensible conclusion is that some junior interviews
+already assess broader engineering competencies. A universal historical
+downward shift, senior-equivalent proficiency, or increasing LeetCode
+difficulty is not established. Add code review, correctness reasoning,
+changing constraints and basic design judgement to practice without
+imposing senior-level architecture expectations.</p>
+<h1 id="part-iii-session-facilitation">Part III — Session
+facilitation</h1>
+<h2 id="introduction-what-are-we-actually-practising">Introduction: What
+are we actually practising?</h2>
+<p>A technical interview evaluates the candidate’s ability to develop a
+solution, not just the final submission. Introduce problem-solving,
+implementation and verification, adaptability and engineering judgement.
+Communication enables all of these: participants should be able to
+express their reasoning sufficiently for another engineer to understand
+and engage with it. Eloquence, constant narration and polished English
+are not the objective. Quiet thinking, diagrams and examples are
+welcome.</p>
+<p>Explain the five interview patterns briefly: algorithmic and
+progressive problem-solving are the primary focus; practical
+engineering, fundamentals and design judgement can be explored through
+follow-ups. Avoid presenting the research as a universal hiring
+standard.</p>
+<h2 id="suggested-three-hour-agenda">Suggested three-hour agenda</h2>
+<table>
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Time</th>
+<th>Activity</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>00:00–00:15</td>
+<td>Introduction</td>
+<td>Objectives, brief research context, collect concerns</td>
+</tr>
+<tr class="even">
+<td>00:15–00:55</td>
+<td>Advent of Code demo</td>
+<td>Reasoning, implementation, adaptation</td>
+</tr>
+<tr class="odd">
+<td>00:55–01:05</td>
+<td>Demo debrief</td>
+<td>Identify observable competencies</td>
+</tr>
+<tr class="even">
+<td>01:05–01:15</td>
+<td>Break</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>01:15–02:15</td>
+<td>Participant practice</td>
+<td>Three short rotating mock interviews</td>
+</tr>
+<tr class="even">
+<td>02:15–02:45</td>
+<td>Guided discussion</td>
+<td>Common difficulties and alternatives</td>
+</tr>
+<tr class="odd">
+<td>02:45–03:00</td>
+<td>Reflection</td>
+<td>Individual next steps</td>
+</tr>
+</tbody>
+</table>
+<p>The previous event spent roughly 70 minutes on introductions and
+individual concerns. Collect concerns briefly and address them during
+practice or debrief instead. The agenda is adjustable to attendance and
+experience.</p>
+<h2 id="advent-of-code-demonstration">Advent of Code demonstration</h2><figure><div class="diagram"><div class="node">Part 1</div><span class="arrow">→</span><div class="node">Baseline</div><span class="arrow">→</span><div class="node">Part 2 reveal</div><span class="arrow">→</span><div class="node">Discover limitation</div><span class="arrow">→</span><div class="node">Adapt</div><span class="arrow">→</span><div class="node">Verify</div></div></figure>
+<p>Use the two-part structure to demonstrate progressive
+problem-solving. Prepare the straightforward baseline implementation
+beforehand; spend live coding time on consequential decisions, testing
+and debugging. Be transparent that the demonstration is prepared rather
+than pretending to discover a known solution spontaneously.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Stage</th>
+<th>Demonstrate</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Read Part 1</td>
+<td>Restate requirements and clarify assumptions</td>
+</tr>
+<tr class="even">
+<td>Explore examples</td>
+<td>Form hypotheses and identify properties</td>
+</tr>
+<tr class="odd">
+<td>Establish baseline</td>
+<td>Explain correctness and complexity</td>
+</tr>
+<tr class="even">
+<td>Implement and test</td>
+<td>Show nontrivial decisions and targeted tests</td>
+</tr>
+<tr class="odd">
+<td>Reveal Part 2</td>
+<td>Identify changed constraints and invalid assumptions</td>
+</tr>
+<tr class="even">
+<td>Investigate</td>
+<td>Invite hypotheses and give graduated prompts</td>
+</tr>
+<tr class="odd">
+<td>Adapt</td>
+<td>Develop a revised representation or algorithm</td>
+</tr>
+<tr class="even">
+<td>Verify and reflect</td>
+<td>Explain correctness, limitations and lessons</td>
+</tr>
+</tbody>
+</table>
+<h3 id="candidate-demo-problems">Candidate demo problems</h3>
+<table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>AoC 2026 problem (as discussed)</th>
+<th>Learning opportunity</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Day 5 — Button machine</td>
+<td>Graph modelling, DFS versus BFS, termination; beginner-friendly</td>
+</tr>
+<tr class="even">
+<td>Day 6 — Tangled lights</td>
+<td>Graph structure and distance properties</td>
+</tr>
+<tr class="odd">
+<td>Day 7 — Symbol dependencies</td>
+<td>Reformulating dependencies as equations</td>
+</tr>
+<tr class="even">
+<td>Day 8 — Character stream</td>
+<td>Pattern discovery and scaling; progressive demo candidate</td>
+</tr>
+<tr class="odd">
+<td>Day 9 — Trace puzzle</td>
+<td>Constraint propagation and search; advanced</td>
+</tr>
+<tr class="even">
+<td>Day 10 — Robot regions</td>
+<td>State-space search and heuristics; advanced</td>
+</tr>
+<tr class="odd">
+<td>Day 11 — Logistics software</td>
+<td>Reverse reasoning, pruning and compression; advanced</td>
+</tr>
+</tbody>
+</table>
+<p>Day 5 is a suggested beginner option; Day 8 is a suggested option for
+a mixed audience if its complexity fits the time. Day 8 introduces an
+increase of 100 trillion in the starting position, making direct
+simulation impractical. Explore iteration boundaries and reverse index
+mappings to compute only the requested characters. These are
+suggestions, not a final problem selection.</p>
+<h3 id="facilitating-an-aha-moment">Facilitating an aha moment</h3>
+<p>Prepare small examples that expose the key observation. Ask what
+information is unnecessary, what remains invariant, where a character
+originates, or whether a smaller subproblem can be reused. Allow
+participants to propose hypotheses before revealing the insight. Explain
+why the observation changes the algorithm. Show how to communicate
+partial progress, uncertainty and corrections without narrating every
+thought.</p>
+<h2 id="participant-practice">Participant practice</h2><figure><div class="diagram"><div class="node">Candidate</div><span class="arrow">→</span><div class="node">Interviewer</div><span class="arrow">→</span><div class="node">Observer</div><span class="arrow">→</span><div class="node">Rotate</div></div></figure>
+<p>Groups of three rotate candidate, interviewer and observer roles
+every 20 minutes (short exercises, not full interviews). The candidate
+reasons and implements; the interviewer clarifies, probes and offers
+hints; the observer records concrete evidence and feedback. The
+facilitator monitors groups and resolves difficulties. If attendance
+does not divide evenly, use pairs or facilitator-supported groups.</p>
+<p>Use a common base problem with optional follow-ups: first solve
+correctly, then adapt to changed constraints, then discuss trade-offs or
+review an alternative implementation. Do not make advanced follow-ups
+mandatory for beginners. Offer hints progressively and note meaningful
+assistance without scoring it.</p>
+<h2 id="preparation-and-reflection">Preparation and reflection</h2>
+<ul>
+<li>Prepare a short research summary, demo problem, baseline code,
+discovery examples and Part 2 reveal.</li>
+<li>Select short practice problems with hints and follow-ups; prepare
+the lightweight feedback sheet.</li>
+<li>During the debrief, ask what went well, where reasoning broke down,
+what an interviewer could observe, and what to practise next.</li>
+</ul>
+<p>Success is not the number of problems solved; it is whether
+participants leave better equipped to approach, express, implement and
+verify solutions to unfamiliar problems.</p>
+<h1 id="part-iv-evaluation-principles">Part IV — Evaluation
+principles</h1>
+<p><em>Proposed educational framework · December 2026</em></p>
+<h2 id="purpose">Purpose</h2>
+<p>A technical interview should evaluate a candidate’s ability to
+understand, reason about, implement, verify and adapt solutions to
+unfamiliar problems. Communication should enable candidates to express
+their technical reasoning without becoming a bottleneck to demonstrating
+their abilities.</p>
+<p>This framework establishes evaluation principles before assigning
+scores, weights or pass/fail thresholds. It draws on our interview
+research and is intended for LeetCode practice and Advent of Code
+demonstrations, not as a validated company hiring standard.</p>
+<h2 id="evaluate-the-process-not-just-the-outcome">1. Evaluate the
+process, not just the outcome</h2>
+<p>A correct solution is important but is not sufficient evidence of
+strong problem-solving ability. An incomplete solution does not
+necessarily indicate poor technical ability. Evaluate problem
+comprehension, hypothesis formation, investigation, approach selection,
+implementation and verification. A memorised optimal solution does not
+necessarily demonstrate stronger independent reasoning than a partially
+completed solution derived from first principles.</p>
+<h2 id="communication-should-enable-not-constrain-technical-performance">2.
+Communication should enable, not constrain, technical performance</h2>
+<p>The candidate should express their thinking sufficiently for the
+interviewer to understand, question and engage with it. Do not reward
+eloquence, confidence or continuous narration for their own sake.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Evaluate</th>
+<th>Do not penalise by default</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Expressing reasoning</td>
+<td>Taking time to think</td>
+</tr>
+<tr class="even">
+<td>Clarifying assumptions</td>
+<td>Speaking slowly</td>
+</tr>
+<tr class="odd">
+<td>Communicating difficulties</td>
+<td>Using diagrams instead of words</td>
+</tr>
+<tr class="even">
+<td>Understanding feedback</td>
+<td>Imperfect English</td>
+</tr>
+<tr class="odd">
+<td>Explaining decisions</td>
+<td>Lack of presentation polish</td>
+</tr>
+</tbody>
+</table>
+<p>Communication becomes a performance concern when it prevents
+meaningful technical collaboration or assessment.</p>
+<h2 id="evaluate-reasoning-not-merely-recall">3. Evaluate reasoning, not
+merely recall</h2>
+<p>Algorithm knowledge is valuable, but familiarity is not the same as
+mastery.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Behaviour</th>
+<th>Evidence demonstrated</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Recognises a BFS problem</td>
+<td>Pattern recognition</td>
+</tr>
+<tr class="even">
+<td>Explains why BFS is appropriate</td>
+<td>Algorithmic understanding</td>
+</tr>
+<tr class="odd">
+<td>Derives BFS from requirements</td>
+<td>Independent reasoning</td>
+</tr>
+<tr class="even">
+<td>Identifies when BFS is inappropriate</td>
+<td>Deeper understanding</td>
+</tr>
+<tr class="odd">
+<td>Adapts to weighted edges</td>
+<td>Transfer of knowledge</td>
+</tr>
+</tbody>
+</table>
+<p>Advent of Code can expose participants to less readily recognisable
+problem templates.</p>
+<h2 id="evaluate-engineering-judgement-relative-to-constraints">4.
+Evaluate engineering judgement relative to constraints</h2>
+<p>The optimal solution is not always the most sophisticated solution.
+Evaluate correctness, performance, simplicity, maintainability and
+suitability to constraints. A quadratic solution may be appropriate for
+small inputs; assess whether the candidate understands the trade-off
+rather than automatically requiring the best asymptotic complexity.</p>
+<h2 id="distinguish-conceptual-errors-from-implementation-errors">5.
+Distinguish conceptual errors from implementation errors</h2>
+<table>
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Error type</th>
+<th>Example</th>
+<th>What to investigate</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Conceptual</td>
+<td>Assumes DFS guarantees a shortest path</td>
+<td>Algorithmic understanding</td>
+</tr>
+<tr class="even">
+<td>Modelling</td>
+<td>Represents incorrect relationships as graph edges</td>
+<td>Problem comprehension</td>
+</tr>
+<tr class="odd">
+<td>Logical</td>
+<td>Incorrect termination condition</td>
+<td>Reasoning and correctness</td>
+</tr>
+<tr class="even">
+<td>Implementation</td>
+<td>Off-by-one error</td>
+<td>Coding precision</td>
+</tr>
+<tr class="odd">
+<td>Knowledge</td>
+<td>Unfamiliar language API</td>
+<td>Technical familiarity</td>
+</tr>
+<tr class="even">
+<td>Verification</td>
+<td>Fails to consider empty input</td>
+<td>Testing discipline</td>
+</tr>
+</tbody>
+</table>
+<p>Consider whether the candidate identifies and recovers from mistakes.
+An indexing mistake is different from a fundamentally incorrect
+algorithm.</p>
+<h2 id="evaluate-independence-and-responsiveness-to-assistance-separately">6.
+Evaluate independence and responsiveness to assistance separately</h2>
+<p>Receiving a hint does not automatically constitute poor performance.
+Record both the assistance provided and the candidate’s response.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Assistance level</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Independent</td>
+<td>Discovers the approach without assistance</td>
+</tr>
+<tr class="even">
+<td>General prompt</td>
+<td>Encourages further investigation</td>
+</tr>
+<tr class="odd">
+<td>Directional hint</td>
+<td>Narrows the search space</td>
+</tr>
+<tr class="even">
+<td>Conceptual hint</td>
+<td>Provides a key observation or algorithm</td>
+</tr>
+<tr class="odd">
+<td>Solution provided</td>
+<td>Explains the approach directly</td>
+</tr>
+</tbody>
+</table>
+<p>These are descriptive levels of assistance, not numerical performance
+scores. Two candidates receiving the same hint may demonstrate different
+subsequent reasoning abilities.</p>
+<h2 id="evaluate-verification-as-part-of-problem-solving">7. Evaluate
+verification as part of problem-solving</h2>
+<p>Writing correct code and establishing that code is correct are
+related but distinct competencies. Evaluate tracing examples, edge
+cases, invariants, testing assumptions and debugging unexpected results.
+The rigour of verification should be proportional to the complexity of
+the solution; formal proof is not required for every problem.</p>
+<h2 id="evaluate-adaptability-rather-than-static-knowledge-alone">8.
+Evaluate adaptability rather than static knowledge alone</h2>
+<p>Introduce a new constraint or assumption after the initial problem.
+Ask the candidate to recognise limitations, identify reusable
+observations and develop a revised approach. Recognising why the
+original solution fails is meaningful evidence even if the extension
+remains incomplete. The two-part structure of Advent of Code is
+particularly suitable for this.</p>
+<h2 id="evaluate-against-appropriate-expectations">9. Evaluate against
+appropriate expectations</h2>
+<table>
+<colgroup>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+<col style="width: 33%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Competency</th>
+<th>Junior expectation</th>
+<th>Extended expectation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Problem comprehension</td>
+<td>Understand defined requirements</td>
+<td>Resolve ambiguous requirements</td>
+</tr>
+<tr class="even">
+<td>Reasoning</td>
+<td>Develop a viable algorithm</td>
+<td>Compare viable approaches</td>
+</tr>
+<tr class="odd">
+<td>Implementation</td>
+<td>Correct and readable code</td>
+<td>Robust and extensible code</td>
+</tr>
+<tr class="even">
+<td>Verification</td>
+<td>Identify common edge cases</td>
+<td>Systematically investigate failure modes</td>
+</tr>
+<tr class="odd">
+<td>Judgement</td>
+<td>Explain basic trade-offs</td>
+<td>Balance competing engineering concerns</td>
+</tr>
+<tr class="even">
+<td>Adaptability</td>
+<td>Respond to changing constraints</td>
+<td>Anticipate and accommodate changes</td>
+</tr>
+</tbody>
+</table>
+<p>Extended expectations are opportunities for growth, not mandatory
+requirements for every junior participant. Our research suggests
+expanding competency breadth but does not establish universal
+senior-level proficiency requirements for juniors.</p>
+<h2 id="base-evaluations-on-observable-evidence">10. Base evaluations on
+observable evidence</h2>
+<table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Subjective judgement</th>
+<th>Evidence-based evaluation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Weak at algorithms</td>
+<td>Could not explain why BFS guarantees a shortest path in an
+unweighted graph.</td>
+</tr>
+<tr class="even">
+<td>Poor communicator</td>
+<td>Could not explain the purpose of the maintained state.</td>
+</tr>
+<tr class="odd">
+<td>Careless</td>
+<td>Did not test boundary conditions before concluding.</td>
+</tr>
+<tr class="even">
+<td>Too dependent on hints</td>
+<td>Required a conceptual hint to identify the graph
+representation.</td>
+</tr>
+<tr class="odd">
+<td>Strong problem solver</td>
+<td>Independently derived an invariant and used it to simplify the
+solution.</td>
+</tr>
+</tbody>
+</table>
+<p>Distinguish a competency not demonstrated from one demonstrated to be
+weak. The interview may not have provided an opportunity to assess it.
+Avoid judgements about intelligence, personality or potential.</p>
+<h2 id="consolidated-evaluation-framework">Consolidated evaluation
+framework</h2>
+<p><strong>Core technical competencies:</strong> problem comprehension,
+algorithmic reasoning, implementation, verification and debugging,
+engineering judgement, and adaptability.</p>
+<p><strong>Cross-cutting competency:</strong> communication and
+collaboration enable the expression and assessment of all six
+competencies.</p>
+<p><strong>Cross-cutting evaluation considerations:</strong> degree of
+independence, response to assistance, nature of mistakes, ability to
+recover, expected seniority and observable evidence.</p>
+<h2 id="overarching-philosophy">Overarching philosophy</h2>
+<p>A technical interview should evaluate a candidate’s ability to
+understand, reason about, implement, verify and adapt solutions to
+unfamiliar problems.</p>
+<p>Communication should enable the candidate to express their technical
+reasoning without becoming a bottleneck to demonstrating their
+abilities.</p>
+<p>Evaluation should consider both the outcome and the process through
+which it was achieved, distinguishing independent reasoning from
+assisted reasoning, conceptual misunderstandings from implementation
+mistakes, and unfamiliarity from a lack of understanding.</p>
+<p>Candidates should be evaluated against appropriate expectations using
+observable evidence, with mistakes and difficulties treated as
+opportunities to assess understanding, adaptability and recovery.</p>
+<p>The purpose of evaluation is not merely to determine whether a
+candidate can pass an interview, but to identify the specific
+competencies they can develop to become better software engineers.</p>
+<h2 id="status-and-limitations">Status and limitations</h2>
+<p>This is a proposed educational framework derived from our earlier
+research and discussion. It is not an established industry scoring
+standard. No new research was conducted for this document. Numerical
+weights, scoring anchors, pass/fail thresholds and facilitator
+calibration remain future work.</p>
+<h1 id="part-v-practical-rubric">Part V — Practical rubric</h1>
+<h2 id="lightweight-observation-guide">Lightweight observation
+guide</h2>
+<p>Use the principles in Part IV as background, not a formal scoring
+system. Spend more time engaging with participants than evaluating
+them.</p>
+<table>
+<colgroup>
+<col style="width: 50%"/>
+<col style="width: 50%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Competency</th>
+<th>Guiding question</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Problem comprehension</td>
+<td>Do they understand what they are solving?</td>
+</tr>
+<tr class="even">
+<td>Problem-solving</td>
+<td>Can they develop and justify an appropriate solution?</td>
+</tr>
+<tr class="odd">
+<td>Implementation</td>
+<td>Can they translate their ideas into working code?</td>
+</tr>
+<tr class="even">
+<td>Verification</td>
+<td>Can they establish correctness and recover from mistakes?</td>
+</tr>
+<tr class="odd">
+<td>Engineering judgement</td>
+<td>Do they understand limitations and trade-offs?</td>
+</tr>
+<tr class="even">
+<td>Adaptability</td>
+<td>Can they respond to hints and changing requirements?</td>
+</tr>
+<tr class="odd">
+<td>Communication</td>
+<td>Is communication a bottleneck to expressing their thinking?</td>
+</tr>
+</tbody>
+</table>
+<p>Use <strong>Demonstrated</strong>, <strong>Needs
+improvement</strong>, or <strong>Not assessed</strong> (insufficient
+evidence or opportunity). Record significant hints and mistakes where
+relevant; distinguish conceptual gaps from implementation errors and
+note recovery. No numerical scores, weights, formal error codes or
+pass/fail thresholds. Communication is sufficient when it enables
+meaningful technical collaboration.</p>
+<h2 id="feedback-sheet">Feedback sheet</h2>
+<p>Participant (optional): ____________________ Problem:
+____________________</p>
+<table>
+<thead>
+<tr class="header">
+<th>Competency</th>
+<th style="text-align: center;">Demonstrated</th>
+<th style="text-align: center;">Needs improvement</th>
+<th style="text-align: center;">Not assessed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Problem comprehension</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+</tr>
+<tr class="even">
+<td>Problem-solving</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+</tr>
+<tr class="odd">
+<td>Implementation</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+</tr>
+<tr class="even">
+<td>Verification</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+</tr>
+<tr class="odd">
+<td>Engineering judgement</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+</tr>
+<tr class="even">
+<td>Adaptability</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+</tr>
+<tr class="odd">
+<td>Communication</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+<td style="text-align: center;">☐</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What went well?</strong></p>
+<hr/>
+<p><strong>What could be improved?</strong> (specific evidence,
+significant hints or mistakes)</p>
+<hr/>
+<p><strong>What should they practise next?</strong></p>
+<hr/>
+<h2 id="facilitator-guidance">Facilitator guidance</h2>
+<p>Observe, probe, guide and diagnose. Ask why an approach works, offer
+help without prematurely revealing the solution, and identify the
+underlying cause of difficulty. An incomplete solution or a hint does
+not automatically indicate weak understanding. Feedback should be
+specific and actionable. The evaluation succeeds when participants know
+what they did well, where they struggled and what to practise next.</p>
+<p>This informal guide is proposed for JrDevSG, not a validated company
+rubric. The earlier four-level scoring prototype is superseded by this
+lightweight approach.</p>
+<h1 id="appendix-research-sources-and-frequency-audit">Appendix —
+Research sources and frequency audit</h1>
+<h2 id="source-register-by-employer">8. Source register by employer</h2>
+<p>The following reproduces the CSV source links and candidate summaries
+for auditability. Links were not rechecked in this compilation. Isolated
+negative or positive reviews are not treated as representative.</p>
+<h3 id="google">Google</h3>
+<p><strong>Junior:</strong> Historical early-career report includes
+coding and technical discussion.<br/>
+Official guidance: General hiring process.<br/>
+Primary:
+https://www.google.com/about/careers/applications/how-we-hire/<br/>
+Secondary: https://leetcode.com/discuss/post/555682/<br/>
+Limitations: Global; junior report historical; official technical
+details not established.</p>
+<p><strong>Senior:</strong> L5 report includes algorithms and feed
+system design.<br/>
+Official guidance: General hiring process.<br/>
+Primary:
+https://www.google.com/about/careers/applications/how-we-hire/<br/>
+Secondary: https://www.aced.io/experiences?company=google<br/>
+Limitations: Global; junior report historical; official technical
+details not established.</p>
+<h3 id="meta">Meta</h3>
+<p><strong>Junior:</strong> New-grad reports describe coding assessment
+and two technical rounds.<br/>
+Official guidance: Official full-loop guide described in earlier
+research; URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.com/Interview/Meta-Interview-Questions-E40772.htm?filter.jobTitleExact=Software+Engineer+-+New+Grad<br/>
+Limitations: Global; primary link missing.</p>
+<p><strong>Senior:</strong> Senior infrastructure report describes two
+coding rounds, design and behavioral.<br/>
+Official guidance: Official full-loop guide described in earlier
+research; URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.aced.io/guides/meta-software-engineer-interview/experiences<br/>
+Limitations: Global; primary link missing.</p>
+<h3 id="amazon-aws">Amazon / AWS</h3>
+<p><strong>Junior:</strong> Historical candidate describes coding
+challenge and live coding; level not explicit.<br/>
+Official guidance: Coding assessment, algorithms, OOP and system
+design.<br/>
+Primary:
+https://www.amazon.jobs/content/how-we-hire/interview-prep/software-development-topics<br/>
+Secondary: https://leetcode.com/discuss/post/546670/<br/>
+Limitations: Global; historical reports; experienced proxy.</p>
+<p><strong>Senior:</strong> Experienced candidate describes coding, OOP
+and system design.<br/>
+Official guidance: Coding assessment, algorithms, OOP and system
+design.<br/>
+Primary:
+https://www.amazon.jobs/content/how-we-hire/interview-prep/software-development-topics<br/>
+Secondary: https://leetcode.com/discuss/post/661815/<br/>
+Limitations: Global; historical reports; experienced proxy.</p>
+<h3 id="microsoft">Microsoft</h3>
+<p><strong>Junior:</strong> Recent-grad historical report describes two
+coding interviews and behavioral questions.<br/>
+Official guidance: Coding, design and testing.<br/>
+Primary:
+https://careers.microsoft.com/v2/global/en/technical-interviewing<br/>
+Secondary: https://leetcode.com/discuss/post/546670/<br/>
+Limitations: Global; junior historical.</p>
+<p><strong>Senior:</strong> 2026 senior reports describe coding, design
+and behavioral rounds.<br/>
+Official guidance: Coding, design and testing.<br/>
+Primary:
+https://careers.microsoft.com/v2/global/en/technical-interviewing<br/>
+Secondary:
+https://www2.glassdoor.co.in/Interview/Microsoft-Interview-Questions-E1651.htm?filter.jobTitleExact=Sr.+Software+Engineer<br/>
+Limitations: Global; junior historical.</p>
+<h3 id="grab">Grab</h3>
+<p><strong>Junior:</strong> No level-specific account verified in this
+pass.<br/>
+Official guidance: Earlier research identified official engineering
+guide; URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Primary and junior evidence gaps.</p>
+<p><strong>Senior:</strong> Singapore senior candidate collection; exact
+technical sequence not verified in current excerpts.<br/>
+Official guidance: Earlier research identified official engineering
+guide; URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.sg/Interview/Grab-Interview-Questions-E958580.htm?filter.jobTitleExact=Sr.+Software+Engineer<br/>
+Limitations: Primary and junior evidence gaps.</p>
+<h3 id="shopee">Shopee</h3>
+<p><strong>Junior:</strong> Singapore SWE reports describe OA,
+algorithms and technical rounds; level unspecified.<br/>
+Official guidance: No official technical process verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.co.in/Interview/Shopee-Software-Engineer-Interview-Questions-EI_IE1263091.0%2C6_KO7%2C24.htm<br/>
+Limitations: SDE2 is experienced proxy, not confirmed senior.</p>
+<p><strong>Senior:</strong> Singapore SDE2 account describes coding,
+scalability, networking and production debugging.<br/>
+Official guidance: No official technical process verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.geeksforgeeks.org/interview-experiences/shopee-interview-experience-for-sde-2/<br/>
+Limitations: SDE2 is experienced proxy, not confirmed senior.</p>
+<h3 id="sea-labs">Sea Labs</h3>
+<p><strong>Junior:</strong> 2021 Singapore SDE account describes project
+discussion and coding; level unspecified.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.sg/Interview/Sea-Lab-Interview-Questions-E7701795.htm<br/>
+Limitations: Historical single account.</p>
+<p><strong>Senior:</strong> Not established.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Historical single account.</p>
+<h3 id="bytedance-tiktok">ByteDance / TikTok</h3>
+<p><strong>Junior:</strong> Singapore intern coding assessment reported
+in compilation.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: https://interviewquestions.app/tiktok/<br/>
+Limitations: TikTok evidence only; senior proxy.</p>
+<p><strong>Senior:</strong> Singapore SWE account describes projects,
+networking and coding; seniority unspecified.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://prachub.com/interview-experiences/tiktok-software-engineer-interview-projects-systems-topics-and-treenode-dp-a6b5fb6f04<br/>
+Limitations: TikTok evidence only; senior proxy.</p>
+<h3 id="lazada">Lazada</h3>
+<p><strong>Junior:</strong> Not established.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Both evidence types missing.</p>
+<p><strong>Senior:</strong> Not established.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Both evidence types missing.</p>
+<h3 id="govtech">GovTech</h3>
+<p><strong>Junior:</strong> Not established in current source
+excerpts.<br/>
+Official guidance: General competency-based hiring guidance; URL not
+recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Senior single account.</p>
+<p><strong>Senior:</strong> Singapore senior report describes
+HackerRank, live coding, design and deep dive.<br/>
+Official guidance: General competency-based hiring guidance; URL not
+recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.com/Interview/GovTech-Interview-Questions-E1371268.htm<br/>
+Limitations: Senior single account.</p>
+<h3 id="ogp">OGP</h3>
+<p><strong>Junior:</strong> March 2026 Singapore SWE account reports
+Codility and two coding rounds; level unspecified.<br/>
+Official guidance: Core, senior and lead: assessment, two technical
+interviews, hiring manager.<br/>
+Primary:
+https://ask.gov.sg/ogp/questions/clglq06pq000el608d57ac6zf<br/>
+Secondary:
+https://www.glassdoor.com/Interview/Open-Government-Products-Interview-Questions-E2503777.htm<br/>
+Limitations: General candidate account aligns with official process;
+level not established.</p>
+<p><strong>Senior:</strong> Official senior process exists; no
+senior-specific candidate account verified.<br/>
+Official guidance: Core, senior and lead: assessment, two technical
+interviews, hiring manager.<br/>
+Primary:
+https://ask.gov.sg/ogp/questions/clglq06pq000el608d57ac6zf<br/>
+Secondary: Not verified<br/>
+Limitations: General candidate account aligns with official process;
+level not established.</p>
+<h3 id="csit">CSIT</h3>
+<p><strong>Junior:</strong> General candidate reports take-home test,
+live test and security vetting; role and level unclear.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.sg/Interview/Centre-for-Strategic-Infocomm-Technologies-Interview-Questions-E592206.htm<br/>
+Limitations: General account is not verified SWE-level evidence.</p>
+<p><strong>Senior:</strong> Not established.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: General account is not verified SWE-level evidence.</p>
+<h3 id="dsta">DSTA</h3>
+<p><strong>Junior:</strong> Three SWE accounts report coding assessment
+and interview; projects and fundamentals vary.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://api.glassdoor.com/Interview/Defence-Science-and-Technology-Agency-Software-Engineer-Interview-Questions-EI_IE241782.0%2C37_KO38%2C55.htm<br/>
+Limitations: Singapore/general SWE; levels unspecified.</p>
+<p><strong>Senior:</strong> Not established.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Singapore/general SWE; levels unspecified.</p>
+<h3 id="dbs">DBS</h3>
+<p><strong>Junior:</strong> Technology management associate report
+describes coding and SQL assessment.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.sg/Interview/DBS-Bank-Interview-Questions-E611812.htm<br/>
+Limitations: Graduate programme proxy; senior proxy; technical content
+varies.</p>
+<p><strong>Senior:</strong> General SWE reports describe frameworks,
+Redis, Kafka and scenario discussion; level unspecified.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://static.glassdoor.co.uk/Interview/DBS-Bank-Software-Engineer-Interview-Questions-EI_IE611812.0%2C8_KO9%2C26.htm<br/>
+Limitations: Graduate programme proxy; senior proxy; technical content
+varies.</p>
+<h3 id="ocbc">OCBC</h3>
+<p><strong>Junior:</strong> Not established.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Insufficient level-specific evidence.</p>
+<p><strong>Senior:</strong> General fullstack SWE account lacks
+technical detail.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.sg/Interview/OCBC-Interview-Questions-E9773.htm<br/>
+Limitations: Insufficient level-specific evidence.</p>
+<h3 id="jpmorgan-chase">JPMorgan Chase</h3>
+<p><strong>Junior:</strong> 2024 SDE report describes HackerRank and
+recorded video interview; level unspecified.<br/>
+Official guidance: Graduate and experienced pathways identified earlier;
+URLs not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.com/Interview/J-P-Morgan-Interview-Questions-E145.htm?filter.jobTitleExact=Software+Development+Engineer+%28SDE%29<br/>
+Limitations: Global; both levels proxies.</p>
+<p><strong>Senior:</strong> 2026 SDE report describes coding, PR review
+and system design; level unspecified.<br/>
+Official guidance: Graduate and experienced pathways identified earlier;
+URLs not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.com/Interview/J-P-Morgan-Interview-Questions-E145.htm?filter.jobTitleExact=Software+Development+Engineer+%28SDE%29<br/>
+Limitations: Global; both levels proxies.</p>
+<h3 id="goldman-sachs">Goldman Sachs</h3>
+<p><strong>Junior:</strong> SWE compilation reports coding and OA; level
+unspecified.<br/>
+Official guidance: Campus fundamentals and diagnostics guide identified
+earlier; URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: https://www.askedbefore.io/interview/goldman-sachs<br/>
+Limitations: Debugging assessment not independently corroborated
+here.</p>
+<p><strong>Senior:</strong> 2026 SWE account describes coding, CS
+fundamentals and design; level unspecified.<br/>
+Official guidance: Campus fundamentals and diagnostics guide identified
+earlier; URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.interviewquery.com/guides/goldman-sachs-software-engineer/experiences/7966<br/>
+Limitations: Debugging assessment not independently corroborated
+here.</p>
+<h3 id="visa">Visa</h3>
+<p><strong>Junior:</strong> Campus-heavy SDE collection reports coding,
+OOP, DBMS and projects.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.sg/Interview/Visa-Inc-Interview-Questions-E3035.htm?filter.jobTitleExact=Software+Development+Engineer+%28SDE%29<br/>
+Limitations: Multiple reports; official source missing.</p>
+<p><strong>Senior:</strong> Singapore senior OA and international senior
+coding/design reports.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.com/Interview/Visa-Inc-Interview-Questions-E3035.htm?filter.jobTitleExact=Sr.+Software+Engineer<br/>
+Limitations: Multiple reports; official source missing.</p>
+<h3 id="stripe">Stripe</h3>
+<p><strong>Junior:</strong> Three Dec 2026 new-grad reports describe
+practical implementation, APIs and debugging; one mentions AI.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.com/Interview/Stripe-Interview-Questions-E671932.htm?filter.jobTitleExact=Software+Engineer+%28New+Grad%29<br/>
+Limitations: Global; senior proxy; AI not universal.</p>
+<p><strong>Senior:</strong> General SWE report describes debugging, AI
+coding and HTTP integration; level unspecified.<br/>
+Official guidance: Not verified.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.sg/Interview/Stripe-Interview-Questions-E671932.htm<br/>
+Limitations: Global; senior proxy; AI not universal.</p>
+<h3 id="jane-street">Jane Street</h3>
+<p><strong>Junior:</strong> Intern accounts describe collaborative
+multipart coding.<br/>
+Official guidance: Collaborative SWE coding guidance.<br/>
+Primary: https://www.janestreet.com/join-jane-street/interviewing/<br/>
+Secondary:
+https://www.interviewquery.com/guides/jane-street-software-engineer/experiences/6240
+;
+https://www.aced.io/guides/jane-street-software-engineer-interview/experiences<br/>
+Limitations: Global/APAC; senior single account; avoid conflating
+trading roles.</p>
+<p><strong>Senior:</strong> Senior account describes progressive coding
+and project deep dive.<br/>
+Official guidance: Collaborative SWE coding guidance.<br/>
+Primary: https://www.janestreet.com/join-jane-street/interviewing/<br/>
+Secondary:
+https://www.aced.io/guides/jane-street-software-engineer-interview/experiences<br/>
+Limitations: Global/APAC; senior single account; avoid conflating
+trading roles.</p>
+<h3 id="citadel-citadel-securities">Citadel / Citadel Securities</h3>
+<p><strong>Junior:</strong> Singapore new-grad account reports OA and
+two coding rounds; compilation corroborates.<br/>
+Official guidance: Official campus guide identified earlier; URL not
+recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.jointaro.com/interviews/companies/citadel/experiences/software-engineer-new-grad-singapore-october-28-2025-no-offer-negative-f9afee3a/
+;
+https://www.fastprep.io/experience/citadel-swe-intern-first-round-questions-20-experiences-5rlrvgcc6m<br/>
+Limitations: Senior single report in compilation; primary gap.</p>
+<p><strong>Senior:</strong> Senior report compilation describes design
+and implementation task.<br/>
+Official guidance: Official campus guide identified earlier; URL not
+recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://trueinterview.io/study/citadel-software-engineer-interview-process<br/>
+Limitations: Senior single report in compilation; primary gap.</p>
+<h3 id="hrt">HRT</h3>
+<p><strong>Junior:</strong> Two Singapore intern accounts report OA,
+live coding and OS concepts.<br/>
+Official guidance: Official campus and engineering guides identified
+earlier; URLs not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://www.glassdoor.com/Interview/Hudson-River-Trading-Interview-Questions-E470937.htm
+;
+https://www.glassdoor.sg/Interview/Hudson-River-Trading-Interview-Questions-E470937.htm?filter.jobTitleFTS=Software+Engineer%28Internship%29<br/>
+Limitations: Do not count mirrored reviews twice.</p>
+<p><strong>Senior:</strong> Not established.<br/>
+Official guidance: Official campus and engineering guides identified
+earlier; URLs not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Do not count mirrored reviews twice.</p>
+<h3 id="thoughtworks">Thoughtworks</h3>
+<p><strong>Junior:</strong> Not established.<br/>
+Official guidance: Official Singapore pairing guidance identified
+earlier; URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Single detailed Singapore senior account.</p>
+<p><strong>Senior:</strong> Singapore senior account reports repository
+navigation, feature implementation and design.<br/>
+Official guidance: Official Singapore pairing guidance identified
+earlier; URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary:
+https://api.glassdoor.com/Interview/Thoughtworks-Senior-Software-Engineer-Interview-Questions-EI_IE38334.0%2C12_KO13%2C37.htm<br/>
+Limitations: Single detailed Singapore senior account.</p>
+<h3 id="oracle">Oracle</h3>
+<p><strong>Junior:</strong> Not independently established in this
+pass.<br/>
+Official guidance: Earlier research described general guidance; source
+URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Requires targeted primary and secondary research.</p>
+<p><strong>Senior:</strong> Not independently established in this
+pass.<br/>
+Official guidance: Earlier research described general guidance; source
+URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Requires targeted primary and secondary research.</p>
+<h3 id="sap">SAP</h3>
+<p><strong>Junior:</strong> Not independently established in this
+pass.<br/>
+Official guidance: Earlier research described general guidance; source
+URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Requires targeted primary and secondary research.</p>
+<p><strong>Senior:</strong> Not independently established in this
+pass.<br/>
+Official guidance: Earlier research described general guidance; source
+URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Requires targeted primary and secondary research.</p>
+<h3 id="ibm">IBM</h3>
+<p><strong>Junior:</strong> Not independently established in this
+pass.<br/>
+Official guidance: Earlier research described general guidance; source
+URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Requires targeted primary and secondary research.</p>
+<p><strong>Senior:</strong> Not independently established in this
+pass.<br/>
+Official guidance: Earlier research described general guidance; source
+URL not recovered.<br/>
+Primary: Not recovered / verified<br/>
+Secondary: Not verified<br/>
+Limitations: Requires targeted primary and secondary research.</p>
+<h2 id="frequency-audit-and-limitations">9. Frequency audit and
+limitations</h2>
+<p>Employer tags used in section 2 (manual classification of CSV
+summaries):</p>
+<ul>
+<li><strong>Coding / programming:</strong> Junior — Google,Meta,Amazon /
+AWS,Microsoft,Shopee,Sea Labs,ByteDance / TikTok,OGP,DSTA,DBS,JPMorgan
+Chase,Goldman Sachs,Visa,Stripe,Jane Street,Citadel / Citadel
+Securities,HRT; Senior — Google,Meta,Amazon /
+AWS,Microsoft,Shopee,ByteDance / TikTok,GovTech,JPMorgan Chase,Goldman
+Sachs,Visa,Jane Street,Citadel / Citadel
+Securities,Thoughtworks,Stripe.</li>
+<li><strong>Design (any explicit design mention):</strong> Junior —
+none; Senior — Google,Meta,Amazon / AWS,Microsoft,GovTech,JPMorgan
+Chase,Goldman Sachs,Visa,Citadel / Citadel Securities,Thoughtworks.</li>
+<li><strong>Debugging:</strong> Junior — Stripe; Senior —
+Shopee,Stripe.</li>
+<li><strong>Progressive / multipart coding:</strong> Junior — Jane
+Street; Senior — Jane Street.</li>
+<li><strong>AI-assisted coding:</strong> Junior — Stripe; Senior —
+Stripe.</li>
+</ul>
+<p>The target of three independent accounts per level and two secondary
+platforms per company is not met. Some sources are historical, global,
+unspecified-level or mid-level proxies; some URLs are missing. The same
+link may appear in multiple rows and does not establish independent
+evidence. No new web verification was performed for this compilation.
+Category comparisons and expectations are qualitative, not causal or
+statistically representative.</p>
+</main></body></html>
